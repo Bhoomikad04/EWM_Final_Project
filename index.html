@@ -1,0 +1,41 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>E-Waste Full Project</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="static/css/style.css">
+<script src="https://cdn.jsdelivr.net/npm/@tensorflow/tfjs"></script>
+<script src="https://cdn.jsdelivr.net/npm/@tensorflow-models/coco-ssd"></script>
+<script src="https://cdn.jsdelivr.net/npm/webllm"></script>
+<link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css">
+<script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+</head>
+<body>
+<h1>E-Waste Detector — FULL PROJECT</h1>
+
+<h2>Camera Detection</h2>
+<video id="cam" autoplay playsinline style="width:300px"></video>
+<canvas id="canvas"></canvas>
+
+<h2>Upload Image</h2>
+<input type="file" id="upload">
+
+<h3>Detected: <span id="det">—</span></h3>
+<h3>Confidence: <span id="conf">—</span></h3>
+<ol id="steps"></ol>
+
+<h2>Nearby Recyclers</h2>
+<div id="map" style="height:300px;"></div>
+
+<h2>AI Chatbot</h2>
+<textarea id="msg"></textarea><br>
+<button onclick="send()">Send</button>
+<div id="out"></div>
+
+<script src="static/js/detect.js"></script>
+<script src="static/js/map.js"></script>
+<script src="static/js/ai.js"></script>
+</body>
+</html>
